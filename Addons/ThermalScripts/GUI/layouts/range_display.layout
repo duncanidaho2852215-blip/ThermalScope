@@ -1,0 +1,38 @@
+FrameWidgetClass RangeRoot {
+ visible 0
+ clipchildren 0
+ ignorepointer 1
+ inheritalpha 0
+ position 0 0
+ size 300 100
+ halign center_ref
+ valign center_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ {
+  TextWidgetClass RangeText {
+   clipchildren 0
+   ignorepointer 1
+   ignoregloballv 1
+   color 1 1 1 1
+   position -160 70
+   size 98 26
+   halign center_ref
+   valign center_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   scaled 1
+   text "---- m"
+   font "gui/fonts/Metron28"
+   "exact text" 1
+   "size to text h" 1
+   "size to text v" 1
+   "text halign" right
+   "text valign" center
+  }
+ }
+}

@@ -1,0 +1,17 @@
+# PBO binary files (built output)
+*.pbo
+
+# Texture headers (auto-generated)
+texHeaders.bin
+
+# DayZ Tools temp files
+*.bisign
+*.bikey
+
+# Editor/OS junk
+Thumbs.db
+.DS_Store
+*.tmp
+
+# Docs/plans (internal only)
+docs/

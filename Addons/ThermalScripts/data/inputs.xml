@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<modded_inputs>
+    <inputs>
+        <!-- Declare custom actions -->
+        <actions>
+            <input name="UAThermalScopeToggle" loc="Toggle Thermal Scope" visible="true"/>
+        </actions>
+    </inputs>
+
+    <!-- Default preset using ModdedPreset_000 -->
+    <preset name="ModdedPreset_000">
+        <input name="UAThermalScopeToggle">
+            <btn name="kT"/>
+        </input>
+    </preset>
+    
+    <!-- Alternative: allow Numpad T as backup -->
+    <preset name="ModdedPreset_001">
+        <input name="UAThermalScopeToggle">
+            <btn name="kT"/>
+        </input>
+    </preset>
+</modded_inputs>
